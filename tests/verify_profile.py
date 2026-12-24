@@ -44,6 +44,30 @@ def verify_svgs() -> None:
     print("[OK] svgs verified (2/2)")
 
 
+def verify_workflow() -> None:
+    wf_path = ROOT / ".github" / "workflows" / "snake.yml"
+    assert wf_path.exists(), "Missing workflow file: .github/workflows/snake.yml"
+    raw = wf_path.read_text(encoding="utf-8")
+
+    required_tokens = [
+        "schedule:",
+        "workflow_dispatch:",
+        "permissions:",
+        "contents: write",
+        "Platane/snk@v3",
+        "github_user_name: Ja40n",
+        "github-contribution-grid-snake.svg",
+        "github-contribution-grid-snake-dark.svg",
+        "target_branch: output",
+    ]
+    for token in required_tokens:
+        assert token in raw, f"Missing '{token}' in .github/workflows/snake.yml"
+
+    # Basic indentation & tab check (YAML forbids tabs)
+    assert "\t" not in raw, "YAML workflow must not contain literal tab characters"
+    print("[OK] workflow verified")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--stage", choices=["svgs", "workflow", "all"], default="all")
@@ -51,8 +75,11 @@ def main() -> int:
 
     if args.stage == "svgs":
         verify_svgs()
+    elif args.stage == "workflow":
+        verify_workflow()
     else:
         verify_svgs()
+        verify_workflow()
     return 0
 
 

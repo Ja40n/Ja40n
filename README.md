@@ -1,30 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-card-light.svg">
-  <img align="right" width="390" alt="profile.json" src="./assets/profile-card-dark.svg">
-</picture>
+<table>
+  <tr>
+    <td valign="middle">
+      <h2>Hi, I'm Hongsheng (Jason) Yang</h2>
+      <p>
+        <b>Computer Science @ University of Toronto</b> · Toronto, ON<br />
+        Building <b>AI security &amp; agent tooling</b>, <b>LLM post-training pipelines</b>, and <b>low-overhead systems software</b>.
+      </p>
+      <p>🟢 <b>Seeking AI Engineering &amp; Software Engineering Internships</b></p>
+      <p>
+        📧 <a href="mailto:jason205007457@gmail.com">jason205007457@gmail.com</a> · 📱 <code>+1 (368) 977-0988</code>
+        <!-- Optional links (uncomment when ready):
+        · 💼 <a href="https://www.linkedin.com/in/your-handle">LinkedIn</a> · 📄 <a href="https://your-resume-link">Resume</a>
+        -->
+      </p>
+      <p>
+        <b>Languages:</b> <code>Rust</code> · <code>Python</code> · <code>Java</code> · <code>TypeScript</code> · <code>SQL</code><br />
+        <b>AI &amp; ML:</b> <code>Activation Probing</code> · <code>LoRA / QLoRA</code> · <code>Iterative DPO</code> · <code>llama.cpp</code> · <code>OpenAI-Compatible Proxies</code><br />
+        <b>Systems &amp; SWE:</b> <code>Tauri 2</code> · <code>FastAPI / Uvicorn</code> · <code>Win32 API (ctypes / WOF)</code> · <code>PySide6</code> · <code>GitHub Actions CI/CD</code>
+      </p>
+    </td>
+    <td width="415" valign="middle" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/profile-card-light.svg" />
+        <img width="390" alt="profile.json" src="./assets/profile-card-dark.svg" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
-## Hi, I'm Hongsheng (Jason) Yang
-
-**Computer Science @ University of Toronto** · Toronto, ON  
-Building **AI security & agent tooling**, **LLM post-training pipelines**, and **low-overhead systems software**.
-
-🟢 **Seeking AI Engineering & Software Engineering Internships**
-
-📧 [jason205007457@gmail.com](mailto:jason205007457@gmail.com) · 📱 [+1 (368) 977-0988](tel:+13689770988)
-<!-- Optional links (uncomment when ready):
-· 💼 [LinkedIn](https://www.linkedin.com/in/your-handle) · 📄 [Resume](https://your-resume-link)
--->
-
-**Languages:** `Rust` · `Python` · `Java` · `TypeScript` · `SQL`  
-**AI & ML:** `Activation Probing` · `LoRA / QLoRA` · `Iterative DPO` · `llama.cpp` · `OpenAI-Compatible Proxies`  
-**Systems & SWE:** `Tauri 2` · `FastAPI / Uvicorn` · `Win32 API (ctypes / WOF)` · `PySide6` · `GitHub Actions CI/CD`
-
-<br clear="right" />
-
----
-
-### Featured Engineering & AI Projects
+### Featured Engineering &amp; AI Projects
 <!-- Easily edit, reorder, or swap any project card below -->
 
 <table>
@@ -74,8 +79,8 @@ Building **AI security & agent tooling**, **LLM post-training pipelines**, and *
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ja40n/Ja40n/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ja40n/Ja40n/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Ja40n/Ja40n/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ja40n/Ja40n/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ja40n/Ja40n/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Ja40n/Ja40n/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>

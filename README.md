@@ -68,9 +68,9 @@
       <sub><b>Systems Software · Win32 Storage Engine</b></sub>
       <ul>
         <li>Zero-dependency Python <code>ctypes</code> Win32 engine driving <b>Windows WOF (<code>XPRESS16K</code> / <code>LZX</code>)</b> transparent compression—shrinking tested apps (Office, VS Code, Edge, Windows Kits) by <b>38–62%</b> while their NVMe cold reads got <b>16–28%</b> faster.</li>
-        <li>Designed an <b>8-thread unbuffered I/O micro-benchmark loop</b> with automatic regression rollback, privilege-separated UAC verification, CLI + PySide6 GUI, and <b>400+ isolated tests</b> in CI.</li>
+        <li>Designed an <b>8-thread unbuffered I/O micro-benchmark loop</b> with automatic regression rollback, privilege-separated UAC verification, CLI + PySide6 GUI, and <b>670+ isolated tests</b> in CI.</li>
       </ul>
-      <code>Python</code> · <code>Win32 API (ctypes / WOF)</code> · <code>PySide6</code> · <code>400+ Pytest</code>
+      <code>Python</code> · <code>Win32 API (ctypes / WOF)</code> · <code>PySide6</code> · <code>670+ Pytest</code>
     </td>
   </tr>
 </table>
